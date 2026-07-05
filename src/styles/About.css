@@ -1,0 +1,51 @@
+.about{
+    padding:80px 8%;
+    background:#fff;
+}
+
+.about-container{
+    display:flex;
+    align-items:center;
+    gap:60px;
+}
+
+.about-image{
+    flex:1;
+}
+
+.about-image img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-content{
+    flex:1;
+}
+
+.about-content h2{
+    font-size:42px;
+    color:#4b2e1f;
+}
+
+.about-content p{
+    margin:20px 0;
+    line-height:1.8;
+    color:#666;
+}
+
+.about-content button{
+    padding:15px 35px;
+    border:none;
+    border-radius:30px;
+    background:#d2691e;
+    color:white;
+    cursor:pointer;
+}
+
+@media(max-width:900px){
+
+.about-container{
+flex-direction:column;
+}
+
+}

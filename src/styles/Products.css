@@ -1,0 +1,22 @@
+.products {
+  padding: 80px 8%;
+  background: #fffaf5;
+}
+
+.products h2 {
+  text-align: center;
+  font-size: 40px;
+  color: #4b2e1f;
+}
+
+.products p {
+  text-align: center;
+  color: #777;
+  margin: 15px 0 50px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 30px;
+}
